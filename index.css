@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(240, 10%, 4%);
+  --foreground: hsl(0, 0%, 95%);
+  --card: hsl(240, 6%, 10%);
+  --card-foreground: hsl(0, 0%, 95%);
+  --popover: hsl(240, 6%, 10%);
+  --popover-foreground: hsl(0, 0%, 95%);
+  --primary: hsl(142, 86%, 50%);
+  --primary-foreground: hsl(240, 10%, 4%);
+  --secondary: hsl(200, 100%, 50%);
+  --secondary-foreground: hsl(240, 10%, 4%);
+  --muted: hsl(240, 5%, 26%);
+  --muted-foreground: hsl(240, 5%, 65%);
+  --accent: hsl(262, 83%, 58%);
+  --accent-foreground: hsl(0, 0%, 95%);
+  --destructive: hsl(0, 63%, 31%);
+  --destructive-foreground: hsl(0, 0%, 95%);
+  --border: hsl(240, 6%, 20%);
+  --input: hsl(240, 6%, 16%);
+  --ring: hsl(142, 86%, 50%);
+  --chart-1: hsl(142, 86%, 50%);
+  --chart-2: hsl(200, 100%, 50%);
+  --chart-3: hsl(262, 83%, 58%);
+  --chart-4: hsl(45, 93%, 47%);
+  --chart-5: hsl(0, 63%, 31%);
+  --sidebar: hsl(240, 6%, 10%);
+  --sidebar-foreground: hsl(0, 0%, 95%);
+  --sidebar-primary: hsl(142, 86%, 50%);
+  --sidebar-primary-foreground: hsl(240, 10%, 4%);
+  --sidebar-accent: hsl(240, 5%, 26%);
+  --sidebar-accent-foreground: hsl(0, 0%, 95%);
+  --sidebar-border: hsl(240, 6%, 20%);
+  --sidebar-ring: hsl(142, 86%, 50%);
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius: 8px;
+  --shadow-2xs: 0px 2px 0px 0px hsl(142 86% 50% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(142 86% 50% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(142 86% 50% / 0.00), 0px 1px 2px -1px hsl(142 86% 50% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(142 86% 50% / 0.00), 0px 1px 2px -1px hsl(142 86% 50% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(142 86% 50% / 0.00), 0px 2px 4px -1px hsl(142 86% 50% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(142 86% 50% / 0.00), 0px 4px 6px -1px hsl(142 86% 50% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(142 86% 50% / 0.00), 0px 8px 10px -1px hsl(142 86% 50% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(142 86% 50% / 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --background: hsl(240, 10%, 4%);
+  --foreground: hsl(0, 0%, 95%);
+  --card: hsl(240, 6%, 10%);
+  --card-foreground: hsl(0, 0%, 95%);
+  --popover: hsl(240, 6%, 10%);
+  --popover-foreground: hsl(0, 0%, 95%);
+  --primary: hsl(142, 86%, 50%);
+  --primary-foreground: hsl(240, 10%, 4%);
+  --secondary: hsl(200, 100%, 50%);
+  --secondary-foreground: hsl(240, 10%, 4%);
+  --muted: hsl(240, 5%, 26%);
+  --muted-foreground: hsl(240, 5%, 65%);
+  --accent: hsl(262, 83%, 58%);
+  --accent-foreground: hsl(0, 0%, 95%);
+  --destructive: hsl(0, 63%, 31%);
+  --destructive-foreground: hsl(0, 0%, 95%);
+  --border: hsl(240, 6%, 20%);
+  --input: hsl(240, 6%, 16%);
+  --ring: hsl(142, 86%, 50%);
+  --sidebar: hsl(240, 6%, 10%);
+  --sidebar-foreground: hsl(0, 0%, 95%);
+  --sidebar-primary: hsl(142, 86%, 50%);
+  --sidebar-primary-foreground: hsl(240, 10%, 4%);
+  --sidebar-accent: hsl(240, 5%, 26%);
+  --sidebar-accent-foreground: hsl(0, 0%, 95%);
+  --sidebar-border: hsl(240, 6%, 20%);
+  --sidebar-ring: hsl(142, 86%, 50%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  .glow-effect {
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+  }
+
+  .grid-background {
+    background-image: 
+      linear-gradient(rgba(0, 255, 136, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 255, 136, 0.05) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+
+  .bot-status-indicator {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 8px;
+  }
+
+  .status-connected { 
+    background-color: hsl(142, 86%, 50%); 
+  }
+  
+  .status-connecting { 
+    background-color: hsl(45, 93%, 47%); 
+    animation: pulse 1s infinite; 
+  }
+  
+  .status-error { 
+    background-color: hsl(0, 63%, 31%); 
+  }
+}
