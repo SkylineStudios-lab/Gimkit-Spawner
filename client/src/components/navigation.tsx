@@ -1,7 +1,7 @@
 import { Link, useLocation } from "wouter";
 import { Cpu, Settings, Terminal, Activity } from "lucide-react";
 
-export function Navigation() {
+export default function Navigation() {
   const [location] = useLocation();
 
   const navItems = [
